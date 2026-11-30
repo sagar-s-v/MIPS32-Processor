@@ -1,0 +1,34 @@
+    mov r1, r0
+    movi r2,11
+    movi r3, 1
+    mov r5, r0
+    mov r6, r0
+    mov r7, r0
+div_loop:
+    subi r2, r2, 2
+    addi r1, r1, 1
+    mov r0,r0
+    mov r0,r0
+    slt r4, r3, r2
+    mov r0,r0
+    mov r0,r0
+    mov r0,r0
+    bneqz r4, div_loop
+    mov r5, r2
+    mov r2, r1
+    movi r1, 0
+    mov r0,r0
+    mov r0,r0
+    slt r4, r3, r2
+    lsl r5, r5, r6
+    addi r6, r6, 1
+    mov r0, r0
+    mov r0, r0
+    or r7, r5, r7
+    bneqz r4, div_loop
+    lsl r5, r2, r6
+    mov r0,r0
+    mov r0,r0
+    mov r0,r0
+    or r7, r5, r7
+    hlt
